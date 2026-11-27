@@ -2,7 +2,7 @@
 
 The terrain continues over each edge with no cliff and no gap. When you walk over an edge, gravity turns with the ground, and the camera turns with it. When you jump off an edge, you fall in an arc onto the next face.
 
-![A player walks over an edge onto the next face](images/edge-crossing.gif)
+![A player walks over an edge onto the next face](images/edge-crossing.webp)
 
 Mobs, items, arrows, XP orbs and falling blocks also go over edges. Water, lava, sand and gravel flow and fall toward the face that is under them.
 
