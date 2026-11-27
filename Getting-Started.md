@@ -24,7 +24,7 @@ Existing worlds can't be turned into a cube, so you'll need a new one.
 
 ![The Customize screen](images/customize-screen.png)
 
-The middle shows a preview of the cube for your seed, and you can drag it to spin it. The **UP**, **WEST** and **NORTH** labels tell you which face is which, and you spawn on UP.
+The middle shows a preview of the cube for your seed, and you can drag it to spin it. The compass button at the top left turns the **UP**, **WEST** and **NORTH** labels on and off (they're off in the screenshot), so you can tell which face is which. You spawn on UP.
 
 Biomes are on the left and structures on the right, with white rows for what's in this seed and gray for what isn't.
 
