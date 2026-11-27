@@ -82,6 +82,6 @@ On by default, it gives the items a small cube might be missing a second way to 
 
 Rounds off the edges of the cube at the surface. The default is 2 blocks, which is what we test with, and going higher breaks a few things:
 
-- Boats can't get over an edge, because water on the rounded part flows back toward the middle of the face.
+- Boats can't get over an edge, because water converges at the edge and flows into itself.
 - Underground, caves and lakes still meet the edge in a straight cut, since the rounding only happens at the surface.
 - The Nether ignores this setting and always uses the smallest rounding.
