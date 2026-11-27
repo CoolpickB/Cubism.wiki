@@ -35,7 +35,7 @@ You had the Steadfast effect. Steadfast keeps your gravity on one face, so gravi
 
 ### Is the End a cube?
 
-No. In this version, the End is vanilla.
+Not yet. In this version, the End is vanilla. A cube End is planned for a later version.
 
 ### Does Distant Horizons work?
 

@@ -19,7 +19,13 @@
 
 For a full view of the planet from space, use Voxy with Voxygen. Voxygen fills the distant terrain of all six faces, and you do not have to walk around the cube.
 
-![The planet with Voxy](images/voxy.png)
+## Shader packs
+
+Complementary Unbound r5.9.3 follows the shape of the cube. Other shader packs load, but their sky and shadows do not turn with each face.
+
+![An edge with Complementary Unbound](images/complementary-edge.png)
+
+![The planet from space with Complementary Unbound](images/complementary-space.png)
 
 ## Other mods
 

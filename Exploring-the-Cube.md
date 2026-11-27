@@ -2,7 +2,7 @@
 
 The terrain continues over each edge with no cliff and no gap. When you walk over an edge, gravity turns with the ground, and the camera turns with it. When you jump off an edge, you fall in an arc onto the next face.
 
-![A player at the edge between two faces](images/edge-crossing.png)
+![A player walks over an edge onto the next face](images/edge-crossing.gif)
 
 Mobs, items, arrows, XP orbs and falling blocks also go over edges. Water, lava, sand and gravel flow and fall toward the face that is under them.
 
@@ -55,3 +55,5 @@ The Nether is a cube too, with a 128-block cave on each face between a floor and
 A portal takes you to the same face, at half the distance from the center of the face. On a world with 1 stronghold, the Nether has 1 fortress and 1 bastion. Larger cubes have more. Fortress corridors continue over an edge.
 
 ![A Nether edge](images/nether.png)
+
+![The Nether with the Complementary Unbound shader pack](images/nether-butcomplementary.png)

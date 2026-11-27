@@ -2,7 +2,7 @@ Cubism makes the overworld a cube planet in space.
 
 Each of the six faces is a full Minecraft world, with its own biomes, caves and structures. When you walk over an edge, gravity turns 90 degrees and you stand on the next face. Above the build height, the sky opens into space, and you can float out and see the whole planet.
 
-The Nether is a smaller cube of the same type. The End is vanilla.
+The Nether is a smaller cube of the same type. The End does not change yet. A cube End is planned for a later version.
 
 ![The cube planet seen from space](images/cube-from-space.png)
 
