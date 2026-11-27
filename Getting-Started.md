@@ -1,46 +1,46 @@
 ## Install
 
-You need:
+You'll need:
 
-- Minecraft 26.3.
-- Fabric Loader 0.20.1 or later.
-- Fabric API.
-- Java 25.
+- Minecraft 26.3
+- Fabric Loader 0.20.1 or newer
+- Fabric API
+- Java 25
 
-Put the Cubism jar and Fabric API in the `mods` folder. For multiplayer, the server and each player need the mod.
+Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it.
 
 ## Make a world
 
-1. Open **Create New World**.
+1. Hit **Create New World**.
 2. On the **World** tab, set **World Type** to **Cubism**.
-3. Click **Customize** to change the seed and the cube settings. You can also keep the defaults.
-4. Click **Create New World**.
+3. Click **Customize** if you want to pick a seed or change the cube. The defaults are fine too.
+4. Hit **Create New World**.
 
-With the defaults, you get a Tiny cube, and the game generates all of it before you join. Then the planet is complete when you first look at it from space.
+Out of the box you get a Tiny cube, and the game generates all of it before you join. So the first time you fly up and look back, the whole planet's there.
 
-You cannot change an existing world into a cube.
+You can't turn an existing world into a cube. It has to be a new one.
 
 ## The Customize screen
 
 ![The Customize screen](images/customize-screen.png)
 
-The center of the screen shows a preview of the cube for the seed. Drag the preview to turn it. The **UP**, **WEST** and **NORTH** markers show the direction of each face. You start on the UP face.
+The middle shows a preview of the cube for your seed. Drag it to spin it. The **UP**, **WEST** and **NORTH** labels tell you which face is which, and you spawn on UP.
 
-The left list has biomes and the right list has structures. A white row is in this seed. A gray row is not.
+Biomes are on the left, structures on the right. White rows are in this seed, gray ones aren't.
 
-### Find a seed
+### Hunting for a seed
 
-1. Tick the biomes and structures that you want.
-2. Click **Search**. The game tries random seeds.
-3. When a seed has all the ticked items, the search stops. To stop earlier, click **Stop**. The game keeps the closest seed.
+1. Tick the biomes and structures you want.
+2. Hit **Search**, and it starts rolling random seeds.
+3. It stops by itself once a seed has everything you ticked. Or hit **Stop** whenever you like, and it keeps the closest seed it found.
 
-The percent next to a ticked row tells how many of the tried seeds had that item. A red 0% means that the search did not find the item in a seed.
+The percent next to a ticked row is how many of the tried seeds had it. A red 0% means none of them did (yet).
 
-Click a green mark in a list to show where that biome or structure is on the cube.
+Click a green mark in either list to see where that biome or structure sits on the cube.
 
 ### Presets
 
-Click **Presets** for ready-made searches, for example **Mushroom Island** or **Temple Tour**. The planet presets (**Desert Planet**, **Frozen Planet**, **Jungle Planet**, **Swamp Planet** and **Badlands Planet**) also change the climate of the whole cube.
+**Presets** has ready-made searches like **Mushroom Island** and **Temple Tour**. The planet ones (**Desert Planet**, **Frozen Planet**, **Jungle Planet**, **Swamp Planet**, **Badlands Planet** and **Savanna Planet**) also shift the climate of the whole cube.
 
 ## Cube Settings
 
@@ -58,32 +58,30 @@ Click **Cube Settings...** on the Customize screen.
 | Large | 80 chunks (1280 blocks) | 2 of each |
 | Huge | 128 chunks (2048 blocks) | 3 of each |
 
-On a small cube, some structures do not generate at all. See [[Extra Item Sources]].
+Smaller cubes don't have room for every structure. That's what [[Extra Item Sources]] is for.
 
 ### Temperature and Humidity
 
-These sliders move the climate of the whole cube. A hot setting gives more deserts and savannas. A cold setting gives more snow. To set the two sliders back to Normal, click the **Climate** button on the preview. Cave biomes do not change with the climate.
+These push the climate of the whole cube around. Turn up the heat for more desert and savanna, or turn it down for more snow. The **Climate** button on the preview snaps both back to Normal. Cave biomes ignore all of this.
 
 ### Pre-generate
 
-| Value | Result |
+| Value | What happens |
 |---|---|
-| Off | Chunks generate when you explore. |
-| Spawn Face | The face where you start generates before you join. |
-| Whole Cube | All six faces generate before you join. |
+| Off | Chunks generate as you explore. |
+| Spawn Face | Your starting face is ready before you join. |
+| Whole Cube | All six faces are ready before you join. |
 
-When you pick a size, Pre-generate changes to fit it. Tiny and Small get **Whole Cube**. Medium, Large and Huge get **Spawn Face**. You can change it after you pick the size.
+Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face** on Medium, Large and Huge. You can still change it after.
 
 ### Extra Item Sources
 
-On by default. It gives a second source to the items that can be missing from a small cube. Vanilla loot does not change. See [[Extra Item Sources]].
+On by default. It gives the items a small cube might be missing a second way to get them, and leaves vanilla loot alone. Details on the [[Extra Item Sources]] page.
 
 ### Edge Rounding (Experimental)
 
-This setting rounds the edges of the cube at the surface. The default is 2 blocks. We test the mod at this value.
+Rounds off the edges of the cube at the surface. The default is 2 blocks, and that's what we test with. Go higher and some things break:
 
-Larger values break these things:
-
-- Boats cannot go over an edge. Water on the rounded part flows toward the center of the face.
-- Under the surface, caves and lakes meet the edge in a straight cut. The rounding stops at the surface.
-- The Nether does not use this setting. Its edges always have the smallest rounding.
+- Boats can't get over an edge, because water on the rounded part flows back toward the middle of the face.
+- Underground, caves and lakes still meet the edge in a straight cut. The rounding only happens at the surface.
+- The Nether ignores this setting and always uses the smallest rounding.

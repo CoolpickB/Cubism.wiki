@@ -1,42 +1,42 @@
 ## Known limits
 
-- A structure that continues over an edge loses the part past a corner of the cube.
-- Under the surface, caves and lakes meet the edge in a straight cut.
-- Entities and particles use the light of the face that the camera is on.
-- The Nether does not generate before the first player joins.
-- On a small cube with a large view distance, the game also sends the opposite face, which is not visible.
-- Sometimes a short strip of chunks near an edge does not show. Fly away and come back to load it again.
+- A structure that wraps over an edge loses whatever sticks out past a corner of the cube.
+- Underground, caves and lakes meet the edge in a straight cut.
+- Entities and particles take their lighting from whichever face your camera's on.
+- The Nether doesn't generate until the first player joins.
+- On a small cube with a big view distance, the game also sends you the opposite face, even though you can't see it.
+- Once in a while, a short strip of chunks near an edge doesn't show up. Fly away and come back, and it'll load.
 
 ## FAQ
 
-### Can I play on a cube in an existing world?
+### Can I turn an existing world into a cube?
 
-No. You must make a new world with the **Cubism** world type.
+Nope. Make a new world with the **Cubism** world type.
 
-### Will my world work after I update Cubism?
+### Will my world survive an update?
 
-Not always. Cubism is a beta, and an update can break worlds from an older version. Make a backup before you update.
+Not always. It's a beta, and an update can break worlds from an older version. Back up first.
 
-### Does it work on a server?
+### Does it work on servers?
 
-Yes. Install Cubism on the server and on each client.
+Yep. Put Cubism on the server and on every client.
 
-### Why does my world have only one stronghold?
+### Why is there only one stronghold?
 
-A cube is finite, so the number of strongholds depends on the size. Tiny, Small and Medium cubes have 1. Large has 2 and Huge has 3. The Nether has the same number of fortresses and bastions.
+The cube's finite, so the count depends on its size: 1 on Tiny, Small and Medium, 2 on Large, 3 on Huge. Fortresses and bastions use the same numbers.
 
-### Why can I not find an ocean monument or a trail ruin?
+### I can't find an ocean monument (or trail ruins, or...) anywhere
 
-Some structures do not generate on a small cube. Use the search on the Customize screen to find a seed with them, or get their items from [[Extra Item Sources]].
+Small cubes can't fit every structure. Search for a seed that has it on the Customize screen, or get the items through [[Extra Item Sources]].
 
-### I walked off an edge and fell into space. Why?
+### I walked off an edge and fell into space. What happened?
 
-You had the Steadfast effect. Steadfast keeps your gravity on one face, so gravity does not turn at the edge. See [[Steadfast and Heavy Boots]].
+You had Steadfast. It locks your gravity to one face, so gravity doesn't turn at the edge. See [[Steadfast and Heavy Boots]].
 
 ### Is the End a cube?
 
-Not yet. In this version, the End is vanilla. A cube End is planned for a later version.
+Not yet. It's vanilla for now, and a cube End is planned.
 
-### Does Distant Horizons work?
+### What about Distant Horizons?
 
-No. Use Voxy. See [[Mod Support]].
+It doesn't work. Use Voxy instead (see [[Mod Support]]).

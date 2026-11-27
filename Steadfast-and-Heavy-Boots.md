@@ -1,16 +1,16 @@
-The **Steadfast** effect keeps you on the face where you stand. Gravity does not turn at an edge.
+**Steadfast** pins you to the face you're standing on. While you have it, gravity won't turn at an edge.
 
-Use it to mine near the diagonal line between two faces, or deep near the core, where a small step can change your face.
+It's for mining right next to the diagonal between two faces, or deep near the core, where one wrong step can swap your face.
 
-## Rules
+## The catch
 
-- To go to another face, take off the boots or let the effect end.
-- If you walk off an edge with Steadfast, you fall past the side of the cube and do not land.
-- The effect does nothing while you glide with an elytra.
+- To switch faces, take the boots off or wait for the effect to run out.
+- Walk off an edge with Steadfast on and you fall past the side of the cube. Forever. There's no safety net.
+- It does nothing while you're gliding with an elytra.
 
 ## Heavy Boots
 
-While you wear Heavy Boots, you have Steadfast.
+Wear them and you've got Steadfast for as long as they're on.
 
 Make them at a smithing table:
 
@@ -22,9 +22,9 @@ Make them at a smithing table:
 
 ### Heavy Upgrade template
 
-An armorer at level 2 (Apprentice) sells one.
+Apprentice armorers (level 2) sell one.
 
-To make more, put these items in a crafting table. You get 2 templates.
+To copy it, craft this and you get 2 back:
 
 | | | |
 |---|---|---|
@@ -34,19 +34,19 @@ To make more, put these items in a crafting table. You get 2 templates.
 
 ### Heavy Core
 
-Heavy cores grow on budding bedrock at the core of the planet. See [[Exploring the Cube#the-core]].
+They grow on budding bedrock at the core of the planet. See [[Exploring the Cube#the-core]].
 
 ## Potion of Steadfastness
 
-Brew it from an **Awkward Potion** and a **Shulker Shell**.
+Brew an **Awkward Potion** with a **Shulker Shell**.
 
-- Add **Redstone** for a longer effect.
-- Add **Gunpowder** for a splash potion.
-- Add **Dragon's Breath** to a splash potion for a lingering potion.
+- **Redstone** makes it last longer.
+- **Gunpowder** turns it into a splash potion.
+- **Dragon's Breath** turns the splash potion into a lingering one.
 
 ## For map makers
 
-The amplifier of `/effect` forces one face. For example, `/effect give @s cubism:steadfast 30 2` keeps a player on the Up face for 30 seconds. With amplifier 0, the player stays on the face where they stand.
+The `/effect` amplifier forces a face. `/effect give @s cubism:steadfast 30 2` keeps a player on the Up face for 30 seconds. With amplifier 0, they just stay on whatever face they're on.
 
 | Amplifier | Face |
 |---|---|

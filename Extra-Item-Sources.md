@@ -1,22 +1,22 @@
-A cube is finite. On a small cube, some structures do not generate, so about 70 items can be missing from a world.
+A cube is finite, and a small one can't fit every structure. That leaves about 70 items that might not exist anywhere in your world.
 
-The **Extra Item Sources** setting gives each of these items a second source. The setting is on by default. You can turn it off in **Cube Settings**. Vanilla loot does not change.
+**Extra Item Sources** gives each of them a second way in. It's on by default, and you can turn it off in **Cube Settings**. Vanilla loot stays exactly as it is.
 
-| Items | Source |
+| Items | Where to get them |
 |---|---|
-| Armor trims | The armorer sells one trim at each level from 2 to 5. |
+| Armor trims | Armorers sell one trim at each level from 2 to 5. |
 | Newer music discs | A skeleton that kills a creeper can drop one. |
-| Flow and Guster banner patterns | The cartographer sells them. |
-| Swift Sneak III and Wind Burst III books | The librarian sells them. |
-| Prismarine shards and crystals, sponge, heart of the sea | The fisherman sells them. |
-| Wind charges | The weaponsmith sells them. |
-| Breeze rod | A gift to the Hero of the Village. |
-| Pottery sherds | The mason gives one to the Hero of the Village. The wandering trader sells one. |
-| Echo shard | Each wandering trader sells one. |
-| Sniffer egg or nautilus armor | Each wandering trader sells one of the two. |
+| Flow and Guster banner patterns | Cartographers sell them. |
+| Swift Sneak III and Wind Burst III books | Librarians sell them. |
+| Prismarine shards and crystals, sponge, heart of the sea | Fishermen sell them. |
+| Wind charges | Weaponsmiths sell them. |
+| Breeze rod | A gift for the Hero of the Village. |
+| Pottery sherds | Masons give one to the Hero of the Village, and the wandering trader sells one. |
+| Echo shard | Every wandering trader sells one. |
+| Sniffer egg or nautilus armor | Every wandering trader sells one of the two. |
 
-These items have no second source:
+No backup source for these, sorry:
 
-- Trial keys.
-- Camels.
-- The maps from chests.
+- Trial keys
+- Camels
+- Maps from chests
