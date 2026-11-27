@@ -1,4 +1,4 @@
-**Steadfast** pins you to the face you're standing on. While you have it, gravity won't turn at an edge.
+**Steadfast** pins you to the face you're standing on, so gravity won't turn at an edge while you have it.
 
 It's for mining right next to the diagonal between two faces, or deep near the core, where one wrong step can swap your face.
 
@@ -46,7 +46,7 @@ Brew an **Awkward Potion** with a **Shulker Shell**.
 
 ## For map makers
 
-The `/effect` amplifier forces a face. `/effect give @s cubism:steadfast 30 2` keeps a player on the Up face for 30 seconds. With amplifier 0, they just stay on whatever face they're on.
+The `/effect` amplifier forces a face, so `/effect give @s cubism:steadfast 30 2` keeps a player on the Up face for 30 seconds. Amplifier 0 just keeps them on whatever face they're on.
 
 | Amplifier | Face |
 |---|---|

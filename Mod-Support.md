@@ -17,7 +17,7 @@
 
 ## Distant terrain
 
-Want the whole planet visible from space? Run Voxy with Voxygen. Voxygen fills in the distant terrain on all six faces, so you don't have to walk around the cube first.
+Want the whole planet visible from space? Run Voxy with Voxygen, which fills in the distant terrain on all six faces so you don't have to walk around the cube first.
 
 ## Shader packs
 
@@ -29,4 +29,4 @@ Complementary Unbound r5.9.3 is the only pack that follows the shape of the cube
 
 ## Other mods
 
-Anything not on this list is untested. Mods that change world generation, gravity or chunk loading are the likeliest to clash. If something breaks, open an issue on [GitHub](https://github.com/CoolpickB/Cubism/issues).
+Anything not on this list is untested, and mods that change world generation, gravity or chunk loading are the likeliest to clash. If something breaks, open an issue on [GitHub](https://github.com/CoolpickB/Cubism/issues).

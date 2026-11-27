@@ -1,6 +1,6 @@
-A cube is finite, and a small one can't fit every structure. That leaves about 70 items that might not exist anywhere in your world.
+A cube is finite, and a small one can't fit every structure, which leaves about 70 items that might not exist anywhere in your world.
 
-**Extra Item Sources** gives each of them a second way in. It's on by default, and you can turn it off in **Cube Settings**. Vanilla loot stays exactly as it is.
+**Extra Item Sources** gives each of them a second way in, without changing vanilla loot. It's on by default, and you can turn it off in **Cube Settings**.
 
 | Items | Where to get them |
 |---|---|

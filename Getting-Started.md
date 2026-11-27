@@ -7,26 +7,26 @@ You'll need:
 - Fabric API
 - Java 25
 
-Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it.
+Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it too.
 
 ## Make a world
 
 1. Hit **Create New World**.
 2. On the **World** tab, set **World Type** to **Cubism**.
-3. Click **Customize** if you want to pick a seed or change the cube. The defaults are fine too.
+3. Click **Customize** if you want to pick a seed or change the cube, or just keep the defaults.
 4. Hit **Create New World**.
 
 Out of the box you get a Tiny cube, and the game generates all of it before you join. So the first time you fly up and look back, the whole planet's there.
 
-You can't turn an existing world into a cube. It has to be a new one.
+Existing worlds can't be turned into a cube, so you'll need a new one.
 
 ## The Customize screen
 
 ![The Customize screen](images/customize-screen.png)
 
-The middle shows a preview of the cube for your seed. Drag it to spin it. The **UP**, **WEST** and **NORTH** labels tell you which face is which, and you spawn on UP.
+The middle shows a preview of the cube for your seed, and you can drag it to spin it. The **UP**, **WEST** and **NORTH** labels tell you which face is which, and you spawn on UP.
 
-Biomes are on the left, structures on the right. White rows are in this seed, gray ones aren't.
+Biomes are on the left and structures on the right, with white rows for what's in this seed and gray for what isn't.
 
 ### Hunting for a seed
 
@@ -34,7 +34,7 @@ Biomes are on the left, structures on the right. White rows are in this seed, gr
 2. Hit **Search**, and it starts rolling random seeds.
 3. It stops by itself once a seed has everything you ticked. Or hit **Stop** whenever you like, and it keeps the closest seed it found.
 
-The percent next to a ticked row is how many of the tried seeds had it. A red 0% means none of them did (yet).
+The percent next to a ticked row is how many of the tried seeds had it, and a red 0% means none of them did (yet).
 
 Click a green mark in either list to see where that biome or structure sits on the cube.
 
@@ -62,7 +62,7 @@ Smaller cubes don't have room for every structure. That's what [[Extra Item Sour
 
 ### Temperature and Humidity
 
-These push the climate of the whole cube around. Turn up the heat for more desert and savanna, or turn it down for more snow. The **Climate** button on the preview snaps both back to Normal. Cave biomes ignore all of this.
+These push the climate of the whole cube around: turn up the heat for more desert and savanna, or turn it down for more snow. The **Climate** button on the preview snaps both back to Normal, and cave biomes ignore all of this.
 
 ### Pre-generate
 
@@ -76,12 +76,12 @@ Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face
 
 ### Extra Item Sources
 
-On by default. It gives the items a small cube might be missing a second way to get them, and leaves vanilla loot alone. Details on the [[Extra Item Sources]] page.
+On by default, it gives the items a small cube might be missing a second way to get them and leaves vanilla loot alone. Details are on the [[Extra Item Sources]] page.
 
 ### Edge Rounding (Experimental)
 
-Rounds off the edges of the cube at the surface. The default is 2 blocks, and that's what we test with. Go higher and some things break:
+Rounds off the edges of the cube at the surface. The default is 2 blocks, which is what we test with, and going higher breaks a few things:
 
 - Boats can't get over an edge, because water on the rounded part flows back toward the middle of the face.
-- Underground, caves and lakes still meet the edge in a straight cut. The rounding only happens at the surface.
+- Underground, caves and lakes still meet the edge in a straight cut, since the rounding only happens at the surface.
 - The Nether ignores this setting and always uses the smallest rounding.

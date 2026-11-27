@@ -1,16 +1,16 @@
 ## Edges
 
-There's no cliff at an edge. The ground just keeps going, and as you walk over it, gravity and your camera turn with it. Jump off an edge and you'll arc down onto the next face.
+There's no cliff at an edge: the ground just keeps going, and as you walk over it, gravity and your camera turn with it. Jump off an edge and you'll arc down onto the next face.
 
 ![A player walks over an edge onto the next face](images/edge-crossing.webp)
 
 Mobs, items, arrows, XP orbs and falling blocks cross edges too. Water, lava, sand and gravel flow and fall toward whichever face is under them.
 
-If the camera turn makes you queasy, switch off **Edge Camera Tilt** in **Options > Accessibility Settings**. Then the camera stays level until the last 2 blocks before the next face.
+If the camera turn makes you queasy, switch off **Edge Camera Tilt** in **Options > Accessibility Settings**, and the camera will stay level until the last 2 blocks before the next face.
 
 ### Blocks right at the edge
 
-Underground, a diagonal line through the rock splits two faces. Most blocks work fine across it. A few can't turn 90 degrees (repeaters, redstone dust, slabs, stairs and some others), and from the other face those count as air.
+Underground, a diagonal line through the rock splits two faces. Most blocks work fine across it, but a few can't turn 90 degrees (repeaters, redstone dust, slabs, stairs and some others), and from the other face those count as air.
 
 ## Structures
 
@@ -36,15 +36,13 @@ Every face has its own sky, so the sun comes up at a different time on each one.
 
 ## Space
 
-Go past build height and the sky opens into space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere. Out there you float, with the whole planet in view.
+Go past build height and the sky opens into space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere, where you float with the whole planet in view.
 
 ![A player floating in space](images/space.png)
 
 ## The core
 
-Dig deep enough and the caves run all the way down to a bedrock cube at the center.
-
-Budding bedrock sits along its edges and corners and grows heavy cores, slower than amethyst grows. You'll want those cores for [[Steadfast and Heavy Boots]].
+Dig deep enough and the caves run all the way down to a bedrock cube at the center, with budding bedrock along its edges and corners. It grows heavy cores (slower than amethyst grows), and you'll want those for [[Steadfast and Heavy Boots]].
 
 ![Budding bedrock at the core](images/core.png)
 
