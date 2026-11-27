@@ -21,7 +21,7 @@ For a full view of the planet from space, use Voxy with Voxygen. Voxygen fills t
 
 ## Shader packs
 
-Complementary Unbound r5.9.3 follows the shape of the cube. Other shader packs load, but their sky and shadows do not turn with each face.
+Complementary Unbound r5.9.3 follows the shape of the cube. Other shader packs load, but they do not follow the shape of the cube.
 
 ![An edge with Complementary Unbound](images/complementary-edge.png)
 
