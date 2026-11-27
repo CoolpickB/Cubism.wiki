@@ -35,7 +35,7 @@ You had Steadfast, which locks your gravity to one face, so it doesn't turn at t
 
 ### Is the End a cube?
 
-Not yet. It's vanilla for now, but a cube End is planned.
+Not yet, it's plain vanilla. End dimension support is planned for the future.
 
 ### What about Distant Horizons?
 

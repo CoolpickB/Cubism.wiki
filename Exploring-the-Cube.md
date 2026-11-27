@@ -36,7 +36,7 @@ Every face has its own sky, so the sun comes up at a different time on each one.
 
 ## Space
 
-Go past build height and the sky opens into space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere, where you float with the whole planet in view.
+Go past build height and the sky opens into space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere, where you float with the whole planet in view. There's no void damage out there either, so if you drift off, you can kinda swim your way back until the planet's gravity catches you again.
 
 ![A player floating in space](images/space.png)
 

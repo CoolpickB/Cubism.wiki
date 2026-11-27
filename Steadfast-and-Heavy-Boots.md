@@ -26,11 +26,7 @@ Apprentice armorers (level 2) sell one.
 
 To copy it, craft this and you get 2 back:
 
-| | | |
-|---|---|---|
-| Diamond | Heavy Upgrade | Diamond |
-| Diamond | Heavy Core | Diamond |
-| Diamond | Diamond | Diamond |
+![Crafting recipe for 2 Heavy Upgrade templates](images/heavy-upgrade-recipe.png)
 
 ### Heavy Core
 
@@ -39,10 +35,6 @@ They grow on budding bedrock at the core of the planet. See [[Exploring the Cube
 ## Potion of Steadfastness
 
 Brew an **Awkward Potion** with a **Shulker Shell**.
-
-- **Redstone** makes it last longer.
-- **Gunpowder** turns it into a splash potion.
-- **Dragon's Breath** turns the splash potion into a lingering one.
 
 ## For map makers
 
