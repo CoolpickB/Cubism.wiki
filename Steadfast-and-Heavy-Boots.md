@@ -2,7 +2,7 @@
 
 It's for mining right next to the diagonal between two faces, or deep near the core, where one wrong step can swap your face.
 
-## The catch
+## How it works
 
 - To switch faces, take the boots off or wait for the effect to run out.
 - Walk off an edge with Steadfast on and you fall past the side of the cube. Forever. There's no safety net.
