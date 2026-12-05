@@ -1,7 +1,7 @@
 | Mod | Support | Notes |
 |---|---|---|
 | C2ME | 🟢 | |
-| Chunky | 🟢 | `/chunky start` generates the whole cube, all six faces. `/chunky worldborder` picks the whole cube again if you changed the selection. Needs Cubism 0.3.1. |
+| Chunky | 🟢 | `/chunky start` generates the whole cube, all six faces. `/chunky worldborder` picks the whole cube again if you changed the selection. Needs Cubism 0.3.1. On a hard drive, the first save after a big pregen can take a minute or more. `sync-chunk-writes=false` in server.properties makes it quick, but you'll lose some crash safety. |
 | Continuity | 🟢 | Connected textures connect over the edges. |
 | Distant Horizons | 🔴 | Not supported. Use Voxy. |
 | Do a Barrel Roll | 🟢 | |
