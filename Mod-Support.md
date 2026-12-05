@@ -1,16 +1,18 @@
 | Mod | Support | Notes |
 |---|---|---|
 | C2ME | 🟢 | |
+| Chunky | 🟢 | `/chunky start` generates the whole cube, all six faces. `/chunky worldborder` picks the whole cube again if you changed the selection. Needs Cubism 0.3.1. |
 | Continuity | 🟢 | Connected textures connect over the edges. |
 | Distant Horizons | 🔴 | Not supported. Use Voxy. |
 | Do a Barrel Roll | 🟢 | |
 | Entity Culling | 🟡 | Doesn't cull entities on other faces. |
 | Iris | 🟢 | Shader packs load. Only Complementary Unbound r5.9.3 follows the shape of the cube. |
-| Lithium | 🟢 | Cubism turns off a few of Lithium's collision options. |
+| Lithium | 🟢 | Cubism turns off a few of Lithium's collision, hopper and redstone options. |
+| Lithostitched | 🟢 | Village houses stay off the edges, same as vanilla villages. |
 | More Culling | 🟡 | |
 | Sodium | 🟢 | |
 | Voxy | 🟢 | Distant terrain shows on all faces. |
-| Voxygen | 🟢 | Generates the distant terrain for the whole cube. A pre-generated cube loads from the save. |
+| Voxygen | 🟢 | Generates the distant terrain for the whole cube. A pre-generated cube loads from the save. On cubes bigger than Huge, it only generates around you. |
 | Xaero's Minimap and World Map | 🟡 | The maps show the six faces side by side. Waypoints and teleports work over the edges. |
 
 🟢 works. 🟡 works with limits. 🔴 does not work.
