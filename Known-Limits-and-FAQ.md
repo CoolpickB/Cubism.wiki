@@ -3,7 +3,6 @@
 - A structure that wraps over an edge loses whatever sticks out past a corner of the cube.
 - Underground, caves and lakes meet the edge in a straight cut.
 - Entities and particles take their lighting from whichever face your camera's on.
-- The Nether doesn't generate until the first player joins.
 - On a small cube with a big view distance, the game also sends you the opposite face, even though you can't see it.
 - Once in a while, a short strip of chunks near an edge doesn't show up, but flying away and coming back loads it.
 

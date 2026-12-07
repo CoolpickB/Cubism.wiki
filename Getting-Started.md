@@ -72,7 +72,7 @@ These push the climate of the whole cube around: turn up the heat for more deser
 | Spawn Face | Your starting face is ready before you join. |
 | Whole Cube | All six faces are ready before you join. |
 
-Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face** on Medium, Large and Huge. You can still change it after.
+Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face** on Medium, Large and Huge. You can still change it after. It only covers the overworld, so the Nether generates as you explore it, same as vanilla.
 
 ### Extra Item Sources
 
