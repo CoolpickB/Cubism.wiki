@@ -9,6 +9,7 @@
 | Entity Culling | 🟡 | Doesn't cull entities on other faces. |
 | Geophilic | 🟢 | |
 | Iris | 🟢 | Shader packs load. Only Complementary Unbound r5.9.3 follows the shape of the cube. |
+| LambdaBetterGrass | 🟢 | Better grass also covers the steps at the edges, so the grass runs on around them. |
 | Lithium | 🟢 | Cubism turns off a few of Lithium's collision, hopper and redstone options. |
 | Lithostitched | 🟢 | Village houses stay off the edges, same as vanilla villages. |
 | MCA Reborn | 🟡 | Needs Cubism 0.4.0. Pillagers and piglins can't aim their crossbows across an edge. |
