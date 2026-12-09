@@ -34,7 +34,7 @@ Biomes are on the left and structures on the right, with white rows for what's i
 2. Hit **Search**, and it starts rolling random seeds.
 3. It stops by itself once a seed has everything you ticked. Or hit **Stop** whenever you like, and it keeps the closest seed it found.
 
-The percent next to a ticked row is how many of the tried seeds had it, and a red 0% means none of them did (yet).
+The percent next to a ticked row is how many of the tried seeds had it. A red one is stalling the search: either no seed had it, or plenty of seeds had everything else and still missed it. If two of your picks almost never share a cube (say, a frozen river and a warm ocean on a small one), both go red, and unticking either one gets the search moving.
 
 Click a green mark in either list to see where that biome or structure sits on the cube.
 
