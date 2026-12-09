@@ -43,6 +43,8 @@ Fly past build height and you're in space. Gravity gets weaker as you climb and 
 
 Dig deep enough and the caves run all the way down to a bedrock cube at the center, with budding bedrock along its edges and corners. It grows heavy cores (slower than amethyst grows), and you'll want those for [[Steadfast and Heavy Boots]].
 
+The Nether floor has budding bedrock along its edges and corners too (from 0.5.0), down under the lava sea.
+
 ![Budding bedrock at the core](images/core.png)
 
 ## The Nether
