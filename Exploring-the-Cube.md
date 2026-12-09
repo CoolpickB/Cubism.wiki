@@ -1,6 +1,6 @@
 ## Edges
 
-There's no cliff at an edge: the ground just keeps going, and as you walk over it, gravity and your camera turn with it. Jump off an edge and you'll arc down onto the next face.
+You can walk right over an edge, and gravity and your camera turn as you cross. Jump off one and you'll arc down onto the next face.
 
 ![A player walks over an edge onto the next face](images/edge-crossing.webp)
 
@@ -17,8 +17,7 @@ Underground, a diagonal line through the rock splits two faces. Most blocks work
 Structures spawn on all six faces.
 
 - Villages, ancient cities, trial chambers and mineshafts can wrap over an edge.
-- Most others shift away from the edge, or don't generate there.
-- Strongholds, ocean monuments and woodland mansions never cross an edge.
+- Other structures don't cross an edge.
 
 How many strongholds you get depends on the cube size (see [[Getting Started]]).
 
@@ -32,11 +31,11 @@ How many strongholds you get depends on the cube size (see [[Getting Started]]).
 
 ## Day and night
 
-Every face has its own sky, so the sun comes up at a different time on each one. Sky light comes from each face's own "up", which means the bottom face gets a real noon instead of permanent darkness.
+Every face has its own sky, so the sun comes up at a different time on each one, and the bottom face gets daylight like the rest.
 
 ## Space
 
-Go past build height and the sky opens into space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere, where you float with the whole planet in view. There's no void damage out there either, so if you drift off, you can kinda swim your way back until the planet's gravity catches you again.
+Fly past build height and you're in space. Gravity gets weaker as you climb and cuts out completely past the top of the atmosphere, where you float with the whole planet in view. There's no void damage out there either, so if you drift off, you can kinda swim your way back until gravity pulls you down again.
 
 ![A player floating in space](images/space.png)
 
@@ -50,6 +49,6 @@ Dig deep enough and the caves run all the way down to a bedrock cube at the cent
 
 The Nether's a cube as well. Each face is a 128-block cave between a bedrock floor and a bedrock roof, with vanilla Nether terrain and biomes, and the caves carry on over the edges.
 
-A portal takes you to the same face, at half the distance from that face's center. Fortresses and bastions scale with cube size, same as strongholds: 1 of each up to Medium, 2 on Large, 3 on Huge. Fortress corridors can run over an edge.
+A portal takes you to the same face, at half the distance from that face's center. You get as many fortresses and bastions as strongholds, and fortress corridors can run over an edge.
 
 ![A Nether edge](images/nether.png)

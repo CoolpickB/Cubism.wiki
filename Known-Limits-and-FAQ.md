@@ -2,8 +2,8 @@
 
 - A structure that wraps over an edge loses whatever sticks out past a corner of the cube.
 - Underground, caves and lakes meet the edge in a straight cut.
-- Entities and particles take their lighting from whichever face your camera's on.
-- On a small cube with a big view distance, the game also sends you the opposite face, even though you can't see it.
+- Mobs and particles on another face are lit as if they were on yours, so near an edge they can look too bright or too dark.
+- On a small cube with a big view distance, the game loads faces you can't see, which costs some performance.
 - Once in a while, a short strip of chunks near an edge doesn't show up, but flying away and coming back loads it.
 
 ## FAQ
@@ -34,7 +34,7 @@ You had Steadfast, which locks your gravity to one face, so it doesn't turn at t
 
 ### Is the End a cube?
 
-Not yet, it's plain vanilla. End dimension support is planned for the future.
+Not yet. It's plain vanilla for now, and a cube End is planned.
 
 ### What about Distant Horizons?
 

@@ -23,11 +23,11 @@
 
 ## Distant terrain
 
-Want the whole planet visible from space? Run Voxy with Voxygen, which fills in the distant terrain on all six faces so you don't have to walk around the cube first.
+To see the whole planet from space, run Voxy with Voxygen. Voxygen generates the distant terrain on all six faces, so you don't have to walk around the cube first.
 
 ## Shader packs
 
-Complementary Unbound r5.9.3 is the only pack that follows the shape of the cube. Other packs load fine, they just don't bend with it.
+Complementary Unbound r5.9.3 is the only pack that follows the shape of the cube. Other packs load fine but don't follow it.
 
 ![An edge with Complementary Unbound](images/complementary-edge.png)
 

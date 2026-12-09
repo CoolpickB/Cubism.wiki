@@ -5,7 +5,7 @@ It's for mining right next to the diagonal between two faces, or deep near the c
 ## How it works
 
 - To switch faces, take the boots off or wait for the effect to run out.
-- Walk off an edge with Steadfast on and you fall past the side of the cube. Forever. There's no safety net.
+- Walk off an edge with Steadfast on and you fall past the side of the cube, and nothing stops you.
 - It does nothing while you're gliding with an elytra.
 
 ## Heavy Boots

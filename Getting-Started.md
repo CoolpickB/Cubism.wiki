@@ -34,7 +34,7 @@ Biomes are on the left and structures on the right, with white rows for what's i
 2. Hit **Search**, and it starts rolling random seeds.
 3. It stops by itself once a seed has everything you ticked. Or hit **Stop** whenever you like, and it keeps the closest seed it found.
 
-The percent next to a ticked row is how many of the tried seeds had it. A red one is stalling the search: either no seed had it, or plenty of seeds had everything else and still missed it. If two of your picks almost never share a cube (say, a frozen river and a warm ocean on a small one), both go red, and unticking either one gets the search moving.
+The percent next to a ticked row is how many of the tried seeds had it. A red one is why the search is slow, often because it rarely shows up on the same cube as another pick (a frozen river and a warm ocean on a small one, say). Untick a red row and the search goes faster.
 
 Click a green mark in either list to see where that biome or structure sits on the cube.
 
@@ -62,7 +62,7 @@ Smaller cubes don't have room for every structure. That's what [[Extra Item Sour
 
 ### Temperature and Humidity
 
-These push the climate of the whole cube around: turn up the heat for more desert and savanna, or turn it down for more snow. The **Climate** button on the preview snaps both back to Normal, and cave biomes ignore all of this.
+These change the climate of the whole cube: turn up the heat for more desert and savanna, or turn it down for more snow. Cave biomes don't change. The **Climate** button on the preview sets both back to Normal.
 
 ### Pre-generate
 
@@ -76,12 +76,8 @@ Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face
 
 ### Extra Item Sources
 
-On by default, it gives the items a small cube might be missing a second way to get them and leaves vanilla loot alone. Details are on the [[Extra Item Sources]] page.
+On by default, it gives the items a small cube might be missing a second way to get them. Details are on the [[Extra Item Sources]] page.
 
 ### Edge Rounding (Experimental)
 
-Rounds off the edges of the cube at the surface. The default is 2 blocks, which is what we test with, and going higher breaks a few things:
-
-- Boats can't get over an edge, because water converges at the edge and flows into itself.
-- Underground, caves and lakes still meet the edge in a straight cut, since the rounding only happens at the surface.
-- The Nether ignores this setting and always uses the smallest rounding.
+Rounds off the edges of the cube at the surface. The default is 2 blocks. Go higher and boats can't get over an edge anymore. Underground the edge stays sharp either way, and the Nether always uses the smallest rounding.
