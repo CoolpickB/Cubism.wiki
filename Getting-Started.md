@@ -7,7 +7,7 @@ You'll need:
 - Fabric API
 - Java 25
 
-Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it too.
+Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it too. [[Running a Server]] covers the server side.
 
 ## Make a world
 
