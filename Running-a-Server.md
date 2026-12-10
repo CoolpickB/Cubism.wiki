@@ -6,7 +6,7 @@ The easiest way is to design the cube in singleplayer and copy it over:
 
 1. Hit **Create New World**, set **World Type** to **Cubism** and click **Customize**.
 2. Pick a seed and change the cube however you like, same as on [[Getting Started]].
-3. Click **Copy Server Settings**. That puts three lines on your clipboard.
+3. Click **Cube Settings...**, then **Copy Server Settings**. That puts three lines on your clipboard.
 4. Open `server.properties` and paste them over the `level-type`, `level-seed` and `generator-settings` lines that are already there.
 5. Start the server.
 
