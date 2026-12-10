@@ -12,6 +12,7 @@ The Nether's a cube too, only smaller, but the End isn't changed yet (a cube End
 - [[Exploring the Cube]]: edges, gravity, getting around, the core, space and the Nether.
 - [[Steadfast and Heavy Boots]]: stay stuck to one face while you mine near an edge.
 - [[Extra Item Sources]]: where to get the stuff a small cube might not generate.
+- [[Running a Server]]: set up a cube on a dedicated server.
 - [[Mod Support]]: which mods work with Cubism.
 - [[Known Limits and FAQ]]
 

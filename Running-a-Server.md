@@ -36,7 +36,8 @@ generator-settings={"diameter_chunks":48,"pregen":"spawn_face"}
 | `spawn_face` | `up`, `down`, `north`, `south`, `east` or `west` | `up` |
 | `pregen` | `off`, `spawn_face` or `whole_cube` | `whole_cube` |
 | `edge_rounding` | 2 to 96 blocks | 2 |
-| `temperature`, `humidity` | -100 to 100 | 0 |
+| `temperature`, `humidity`, `land` | -100 to 100 | 0 |
+| `climate` | `even` or `poles` | `even` |
 | `extra_item_sources` | `true` or `false` | `true` |
 
 On a server, `pregen` doesn't change with the size the way it does on the Customize screen. Turn it down yourself on a big cube, or players will wait a long time before they can join. Biome picks, layers and the rest are easier to set on the Customize screen and copy.

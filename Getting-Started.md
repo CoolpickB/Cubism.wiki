@@ -38,31 +38,46 @@ The percent next to a ticked row is how many of the tried seeds had it. A red on
 
 Click a green mark in either list to see where that biome or structure sits on the cube.
 
+### Size
+
+The **Size** slider picks how big the cube is:
+
+| Size | Edge length | Strongholds |
+|---|---|---|
+| Pocket Edition | 7 chunks (112 blocks) | 1 |
+| Dwarf Planet | 12 chunks (192 blocks) | 1 |
+| Tiny | 24 chunks (384 blocks) | 1 |
+| Small | 32 chunks (512 blocks) | 1 |
+| Medium | 48 chunks (768 blocks) | 1 |
+| Large | 80 chunks (1280 blocks) | 2 |
+| Huge | 128 chunks (2048 blocks) | 3 |
+| Giant | 256 chunks (4096 blocks) | more |
+| Colossal | 512 chunks (8192 blocks) | more |
+| Absurd | 4096 chunks (65,536 blocks) | more |
+| Basically Infinite | 62,500 chunks (1,000,000 blocks) | more |
+
+Past Huge, the stronghold count grows with the surface of the cube, up to 128. Fortresses and bastions match the stronghold count up to Huge. Smaller cubes don't have room for every structure, and that's what [[Extra Item Sources]] is for.
+
+### Climate
+
+The climate row changes the climate of the whole cube. Cave biomes don't change.
+
+- **Climate: Even** spreads the climate the same way over every face. Switch it to **Climate: Poles** and the two corners where the sun stays low get cold, with the warm places in between.
+- **Temp** turns up the heat for more desert and savanna, or turns it down for more snow.
+- **Humidity** works the same way for wet and dry biomes.
+- **Land** gives you more land or more ocean.
+
+Drag a slider close to what you want, then use the arrow keys to move it 1 at a time. Right-click a slider to set it back to Normal.
+
 ### Presets
 
-**Presets** has ready-made searches like **Mushroom Island** and **Temple Tour**. The planet ones (**Desert Planet**, **Frozen Planet**, **Jungle Planet**, **Swamp Planet**, **Badlands Planet** and **Savanna Planet**) also shift the climate of the whole cube.
+**Presets** has ready-made searches like **Mushroom Island** and **Temple Tour**. The planet ones (**Desert Planet**, **Frozen Planet**, **Jungle Planet**, **Swamp Planet**, **Badlands Planet** and **Savanna Planet**) also shift the climate of the whole cube, **Polar Planet** uses the Poles climate, and **Ocean World** and **Archipelago** change how much land there is.
 
 ## Cube Settings
 
 Click **Cube Settings...** on the Customize screen.
 
 ![The Cube Settings screen](images/cube-settings.png)
-
-### Cube Size
-
-| Size | Edge length | Strongholds, fortresses and bastions |
-|---|---|---|
-| Tiny | 24 chunks (384 blocks) | 1 of each |
-| Small | 32 chunks (512 blocks) | 1 of each |
-| Medium | 48 chunks (768 blocks) | 1 of each |
-| Large | 80 chunks (1280 blocks) | 2 of each |
-| Huge | 128 chunks (2048 blocks) | 3 of each |
-
-Smaller cubes don't have room for every structure. That's what [[Extra Item Sources]] is for.
-
-### Temperature and Humidity
-
-These change the climate of the whole cube: turn up the heat for more desert and savanna, or turn it down for more snow. Cave biomes don't change. The **Climate** button on the preview sets both back to Normal.
 
 ### Pre-generate
 
@@ -72,7 +87,7 @@ These change the climate of the whole cube: turn up the heat for more desert and
 | Spawn Face | Your starting face is ready before you join. |
 | Whole Cube | All six faces are ready before you join. |
 
-Picking a size sets this for you: **Whole Cube** on Tiny and Small, **Spawn Face** on Medium, Large and Huge. You can still change it after. It only covers the overworld, so the Nether generates as you explore it, same as vanilla.
+Picking a size sets this for you: **Whole Cube** up to Small, and **Off** on anything bigger. You can still change it after. It only covers the overworld, so the Nether generates as you explore it, same as vanilla.
 
 ### Extra Item Sources
 
@@ -81,3 +96,7 @@ On by default, it gives the items a small cube might be missing a second way to 
 ### Edge Rounding (Experimental)
 
 Rounds off the edges of the cube at the surface. The default is 2 blocks. Go higher and boats can't get over an edge anymore. Underground the edge stays sharp either way, and the Nether always uses the smallest rounding.
+
+### Copy Server Settings
+
+Copies your cube as lines for a server's `server.properties`. See [[Running a Server]].

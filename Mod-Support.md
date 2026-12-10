@@ -7,6 +7,7 @@
 | Do a Barrel Roll | 🟢 | 3.8.5 | |
 | Ecologics | 🟢 | 2.7.3 | |
 | Entity Culling | 🟡 | 1.11.3 | Doesn't cull entities on other faces. |
+| Flashback | 🟢 | 0.50.0 | Replays show the whole cube. |
 | Geophilic | 🟢 | 3.7 | |
 | Iris | 🟢 | 1.11.7, 1.12.3 | Shader packs load. Only Complementary Unbound r5.10.1 follows the shape of the cube. |
 | LambdaBetterGrass | 🟢 | 2.9.1 | Better grass also covers the steps at the edges, so the grass runs on around them. |
@@ -15,7 +16,10 @@
 | MCA Reborn | 🟡 | 8.2.0 beta 1 | Needs Cubism 0.4.0. Pillagers and piglins can't aim their crossbows across an edge. |
 | More Culling | 🟡 | 1.9.1 | |
 | Nvidium | 🔴 | | Not supported. |
+| ServerReplay | 🟢 | 3.6.0 | Recordings show the whole cube. |
+| Simple Voice Chat | 🟢 | 2.6.27 | You hear players on another face from the direction where they are. |
 | Sodium | 🟢 | 0.9.4 | |
+| Sound Physics Remastered | 🟢 | 1.5.5 | Blocks on the other side of an edge muffle and echo sounds too. |
 | Voxy | 🟢 | 0.2.20 | Distant terrain shows on all faces. With a shader pack, Voxy needs Iris 1.11.7. |
 | Voxygen | 🟢 | 3.0.0 | Generates the distant terrain for the whole cube. A pre-generated cube loads from the save. On cubes bigger than Huge, it only generates around you. |
 | Xaero's Minimap and World Map | 🟡 | 26.6.2 and 1.47.2 | The maps show the six faces side by side. Waypoints and teleports work over the edges. |
