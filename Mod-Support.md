@@ -8,7 +8,7 @@
 | Ecologics | 🟢 | 2.7.3 | |
 | Entity Culling | 🟡 | 1.11.3 | Doesn't cull entities on other faces. |
 | Geophilic | 🟢 | 3.7 | |
-| Iris | 🟢 | 1.11.7, 1.12.3 | Shader packs load. Only Complementary Unbound r5.9.3 follows the shape of the cube. |
+| Iris | 🟢 | 1.11.7, 1.12.3 | Shader packs load. Only Complementary Unbound r5.10.1 follows the shape of the cube. |
 | LambdaBetterGrass | 🟢 | 2.9.1 | Better grass also covers the steps at the edges, so the grass runs on around them. |
 | Lithium | 🟢 | 0.26.3 | Cubism turns off a few of Lithium's collision, hopper and redstone options. |
 | Lithostitched | 🟢 | 2.0.6 | Village houses stay off the edges, same as vanilla villages. |
@@ -16,7 +16,7 @@
 | More Culling | 🟡 | 1.9.1 | |
 | Nvidium | 🔴 | | Not supported. |
 | Sodium | 🟢 | 0.9.4 | |
-| Voxy | 🟢 | 0.2.20 | Distant terrain shows on all faces. |
+| Voxy | 🟢 | 0.2.20 | Distant terrain shows on all faces. With a shader pack, Voxy needs Iris 1.11.7. |
 | Voxygen | 🟢 | 3.0.0 | Generates the distant terrain for the whole cube. A pre-generated cube loads from the save. On cubes bigger than Huge, it only generates around you. |
 | Xaero's Minimap and World Map | 🟡 | 26.6.2 and 1.47.2 | The maps show the six faces side by side. Waypoints and teleports work over the edges. |
 
@@ -30,7 +30,7 @@ To see the whole planet from space, run Voxy with Voxygen. Voxygen generates the
 
 ## Shader packs
 
-Complementary Unbound r5.9.3 is the only pack that follows the shape of the cube. Other packs load fine but don't follow it.
+Complementary Unbound r5.10.1 is the only pack that follows the shape of the cube. Other packs load fine but don't follow it.
 
 ![An edge with Complementary Unbound](images/complementary-edge.png)
 
