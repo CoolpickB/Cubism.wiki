@@ -2,12 +2,11 @@
 
 You'll need:
 
-- Minecraft 26.3
-- Fabric Loader 0.20.1 or newer
-- Fabric API
+- Minecraft 26.3 or 26.4
+- Fabric Loader 0.20.1 or newer with Fabric API, or NeoForge (26.3.0.119 or newer on 26.3, 26.4.0.19-beta or newer on 26.4)
 - Java 25
 
-Drop Cubism and Fabric API into your `mods` folder. For multiplayer, the server and every player need it too. [[Running a Server]] covers the server side.
+There's a Cubism jar for each loader and Minecraft version, like `cubism-0.5.1-fabric-26.3.jar` or `cubism-0.5.1-neoforge-26.4.jar`, so grab the one that matches your game. Drop it into your `mods` folder, plus Fabric API if you're on Fabric. For multiplayer, the server and every player need it too. [[Running a Server]] covers the server side.
 
 ## Make a world
 

@@ -36,4 +36,4 @@ Not yet. It's plain vanilla for now, and a cube End is planned.
 
 ### What about Distant Horizons?
 
-It doesn't work, so use Voxy instead (see [[Mod Support]]).
+It works since Cubism 0.5.1, and so does Voxy. Both draw the whole cube folded over the edges. See [[Mod Support]] for the versions we tested.

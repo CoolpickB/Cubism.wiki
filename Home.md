@@ -18,6 +18,6 @@ The Nether's a cube too, only smaller, but the End isn't changed yet (a cube End
 
 ## Version
 
-Cubism is a beta for Minecraft 26.3 on Fabric. Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cubism). An update can break worlds made on an older version, so back up before you update.
+Cubism is a beta for Minecraft 26.3 and 26.4, on Fabric and NeoForge. Download it from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cubism). An update can break worlds made on an older version, so back up before you update.
 
 Found a bug? Open an issue on [GitHub](https://github.com/CoolpickB/Cubism/issues).

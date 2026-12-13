@@ -1,4 +1,4 @@
-Cubism works on a dedicated Fabric server. The server and every player need Fabric API and the same version of Cubism.
+Cubism works on a dedicated Fabric or NeoForge server. The server and every player need the same version of Cubism, plus Fabric API on Fabric.
 
 ## Set up the world
 
